@@ -1,0 +1,10 @@
+# Claude Code local config / memory
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Captured internal-state data lives in the agentdojo submodule and is ignored there.
