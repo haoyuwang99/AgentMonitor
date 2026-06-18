@@ -1,3 +1,3 @@
 [submodule "agentdojo"]
 	path = agentdojo
-	url = https://github.com/ethz-spylab/agentdojo.git
+	url = git@github.com:haoyuwang99/agentdojo.git
